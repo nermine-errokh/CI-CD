@@ -16,7 +16,7 @@ def test_home_returns_message():
     client = get_client()
     response = client.get("/")
     data = response.get_json()
-    assert data["message"] == "Hello!"
+    assert data["message"] == "Wrong message"
     assert data["status"] == "ok"
 
 def test_health_check():
